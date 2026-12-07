@@ -283,14 +283,14 @@
     dct:format "text/turtle" ;
     prov:wasAttributedTo _:cb17caf309480aef05445dd7a46743acf217e15b3127bcd675b9d6d47f4e1a1c58c ;
     prov:wasGeneratedBy [ a prov:Activity ;
-            prov:endedAtTime "2026-12-04T13:48:37.631018"^^xsd:dateTime ;
-            prov:startedAtTime "2026-12-04T13:48:37.508301"^^xsd:dateTime ;
+            prov:endedAtTime "2026-12-07T13:57:37.621401"^^xsd:dateTime ;
+            prov:startedAtTime "2026-12-07T13:57:37.436137"^^xsd:dateTime ;
             prov:used [ a prov:Entity ;
                     dct:format "application/yaml" ;
                     rdfs:seeAlso <file:///src/ogc/bblocks/register-context.yaml> ],
                 [ a prov:Entity ;
                     dct:format "application/json" ;
-                    dct:hasVersion "git:4127a15e31eff5c097d463883482c8b48f6196ad" ;
+                    dct:hasVersion "git:f2e6c39d9e21160c10c8049c149b49924786e927" ;
                     rdfs:seeAlso <https://nielshoffmann.github.io/geodcat-ogcapi-records/build/register.json> ] ;
             prov:wasAssociatedWith _:cb17caf309480aef05445dd7a46743acf217e15b3127bcd675b9d6d47f4e1a1c58c ] .
 
@@ -823,7 +823,7 @@
 
 For more information see the [GeoDCAT model development methdology](https://github.com/opengeospatial/GeoDCAT-SWG/blob/main/METHODOLOGY.md)
 """^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
-    dct:modified "2026-12-04T13:48:18.825412"^^xsd:dateTime ;
+    dct:modified "2026-12-07T13:57:17.753266"^^xsd:dateTime ;
     owl:imports <https://ogcincubator.github.io/bblocks-ogcapi-records/build/register.json>,
         <https://ogcincubator.github.io/bblocks-stac/build/register.json>,
         <https://ogcincubator.github.io/cross-domain-model/build/register.json>,
