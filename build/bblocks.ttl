@@ -283,15 +283,15 @@
     dct:format "text/turtle" ;
     prov:wasAttributedTo _:cb115e36eca8706f0f921250bc7ebfc5ebafdccfcb35f5dee03792b4cc957b6f3e4 ;
     prov:wasGeneratedBy [ a prov:Activity ;
-            prov:endedAtTime "2026-12-19T09:30:39.345587"^^xsd:dateTime ;
-            prov:startedAtTime "2026-12-19T09:30:39.149976"^^xsd:dateTime ;
+            prov:endedAtTime "2026-12-22T10:36:48.231797"^^xsd:dateTime ;
+            prov:startedAtTime "2026-12-22T10:36:48.053979"^^xsd:dateTime ;
             prov:used [ a prov:Entity ;
-                    dct:format "application/yaml" ;
-                    rdfs:seeAlso <file:///src/ogc/bblocks/register-context.yaml> ],
-                [ a prov:Entity ;
                     dct:format "application/json" ;
-                    dct:hasVersion "git:7e05eea600919417414406120795232828a5d08a" ;
-                    rdfs:seeAlso <https://nielshoffmann.github.io/geodcat-ogcapi-records/build/register.json> ] ;
+                    dct:hasVersion "git:9e4d194868e190fca9fe3f5c90fd649624d46229" ;
+                    rdfs:seeAlso <https://nielshoffmann.github.io/geodcat-ogcapi-records/build/register.json> ],
+                [ a prov:Entity ;
+                    dct:format "application/yaml" ;
+                    rdfs:seeAlso <file:///src/ogc/bblocks/register-context.yaml> ] ;
             prov:wasAssociatedWith _:cb115e36eca8706f0f921250bc7ebfc5ebafdccfcb35f5dee03792b4cc957b6f3e4 ] .
 
 <https://proj.org/en/latest/schemas/v0.2/projjson.schema.json> rdfs:label "PROJ JSON specification" .
@@ -823,7 +823,7 @@
 
 For more information see the [GeoDCAT model development methdology](https://github.com/opengeospatial/GeoDCAT-SWG/blob/main/METHODOLOGY.md)
 """^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
-    dct:modified "2026-12-19T09:30:20.285564"^^xsd:dateTime ;
+    dct:modified "2026-12-22T10:36:27.637218"^^xsd:dateTime ;
     owl:imports <https://ogcincubator.github.io/bblocks-ogcapi-records/build/register.json>,
         <https://ogcincubator.github.io/bblocks-stac/build/register.json>,
         <https://ogcincubator.github.io/cross-domain-model/build/register.json>,
